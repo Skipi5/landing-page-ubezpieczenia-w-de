@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubezpieczenia Aut w Niemczech - Oszczędź do 850€</title>
+    <meta name="description" content="Porównaj ubezpieczenia samochodowe w Niemczech (KFZ). Sprawdź ponad 330 taryf w 3 minuty i oszczędź do 850€ rocznie.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e40af;
+            --primary-hover: #1d4ed8;
+            --secondary: #f97316;
+            --secondary-hover: #ea580c;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            color: var(--white);
+            padding: 60px 20px 100px;
+            text-align: center;
+        }
+
+        .partner-badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.125rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-top: -60px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .cta-card {
+            background-color: var(--white);
+            border-radius: 24px;
+            padding: 40px 20px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .icon-wrapper {
+            background-color: #dcfce7;
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+
+        .icon-wrapper svg {
+            width: 32px;
+            height: 32px;
+            color: #16a34a;
+        }
+
+        .cta-card h2 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: var(--secondary);
+            color: var(--white);
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.3);
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .guarantee {
+            font-size: 0.875rem;
+            color: var(--text-light);
+            margin-top: 16px;
+        }
+
+        /* Stats */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item:not(:last-child) {
+            border-right: 1px solid #e2e8f0;
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--text-light);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        /* Features */
+        .features {
+            margin-bottom: 40px;
+        }
+
+        .features h3 {
+            text-align: center;
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .feature-card {
+            background-color: var(--white);
+            border-radius: 16px;
+            padding: 24px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border: 1px solid #f1f5f9;
+        }
+
+        .feature-icon {
+            font-size: 1.5rem;
+            background-color: #eff6ff;
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .feature-text h4 {
+            font-size: 1.125rem;
+            margin-bottom: 8px;
+        }
+
+        .feature-text p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+            font-size: 0.875rem;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .footer p {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Responsive */
+        @media (min-width: 768px) {
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            .stat-value {
+                font-size: 1.75rem;
+            }
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .cta-card {
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <span class="partner-badge">Zaufany Partner</span>
+            <h1>Zmień ubezpieczenie auta w DE i zaoszczędź nawet 850€!</h1>
+            <p>Szybkie porównanie ponad 330 taryf w zaledwie 3 minuty. Bezpłatnie, w 100% online i bez zobowiązań.</p>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <div class="cta-card">
+            <div class="icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+            </div>
+            <h2>Wybierz najlepszy taryfikator dla siebie:</h2>
+            <a href="https://www.tarifcheck.com/41R4Spj" target="_blank" rel="noopener noreferrer" class="btn">
+                Sprawdź cenę ubezpieczenia &rarr;
+            </a>
+            <p class="guarantee">Gwarancja najniższej ceny | Bezpieczne połączenie SSL</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-value">330+</div>
+                <div class="stat-label">Taryf</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">0€</div>
+                <div class="stat-label">Kosztów</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">~3 min</div>
+                <div class="stat-label">Czasu</div>
+            </div>
+        </div>
+
+        <section class="features">
+            <h3>Dlaczego warto sprawdzić?</h3>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <div class="feature-text">
+                        <h4>Gigantyczne oszczędności</h4>
+                        <p>Ceny ubezpieczeń zmieniają się każdego dnia. Twój obecny ubezpieczyciel prawdopodobnie jest już za drogi.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <div class="feature-text">
+                        <h4>Wszystko w jednym miejscu</h4>
+                        <p>Nie musisz dzwonić po agentach. Porównaj największe firmy (Allianz, AXA, VHV i wiele innych) naraz.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <div class="feature-text">
+                        <h4>Brak zobowiązań</h4>
+                        <p>Kalkulacja jest darmowa i do niczego nie zobowiązuje. Sprawdzasz, wybierasz i oszczędzasz.</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-text">
+                        <h4>100% Online</h4>
+                        <p>Cały proces załatwisz przez internet bez wychodzenia z domu, wypełniając krótki i intuicyjny formularz.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Portal jest niezależnym operatorem porównawczym. Korzystanie z serwisu jest całkowicie bezpłatne. Po kliknięciu w przycisk zostaniesz przekierowany do oficjalnego formularza naszego partnera - Tarifcheck.de.</p>
+    </footer>
+
+</body>
+</html>
