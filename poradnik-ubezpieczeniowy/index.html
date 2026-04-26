@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik: Jak zmienić ubezpieczenie auta w Niemczech i oszczędzić?</title>
+    <meta name="description" content="Koniec przepłacania! Zobacz nasz prosty poradnik dla Polaków w Niemczech. Sprawdź, kiedy i jak zmienić ubezpieczenie auta (KFZ), by zyskać do 850€ rocznie.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e40af;
+            --primary-hover: #1d4ed8;
+            --secondary: #f97316;
+            --secondary-hover: #ea580c;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --gray-100: #f1f5f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            border-bottom: 1px solid var(--gray-100);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Article Header */
+        .article-header {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 0 0 24px 24px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 15px -3px rgba(30, 64, 175, 0.3);
+        }
+
+        .article-header h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            line-height: 1.3;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Content */
+        .content-section {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            margin-bottom: 40px;
+            border: 1px solid var(--gray-100);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.75rem;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 20px;
+            color: var(--text-dark);
+            font-size: 1.125rem;
+        }
+
+        /* List Styles */
+        .feature-list {
+            list-style: none;
+            margin: 32px 0;
+        }
+
+        .feature-list li {
+            position: relative;
+            padding-left: 56px;
+            margin-bottom: 24px;
+            font-size: 1.125rem;
+            line-height: 1.6;
+        }
+
+        .feature-list li strong {
+            display: block;
+            margin-bottom: 4px;
+            color: var(--primary);
+            font-size: 1.25rem;
+        }
+
+        .list-icon {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 40px;
+            height: 40px;
+            background-color: #eff6ff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            border: 1px solid #bfdbfe;
+        }
+
+        ul.simple-list {
+            list-style-type: disc;
+            margin-left: 24px;
+            margin-bottom: 20px;
+            font-size: 1.125rem;
+        }
+
+        ul.simple-list li {
+            margin-bottom: 8px;
+        }
+
+        /* Trust Section */
+        .trust-section {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--primary);
+            padding: 32px;
+            border-radius: 0 16px 16px 0;
+            margin: 48px 0;
+            font-style: italic;
+            font-size: 1.25rem;
+            color: #1e3a8a;
+            line-height: 1.6;
+        }
+
+        /* CTA */
+        .cta-container {
+            text-align: center;
+            margin: 48px 0 16px;
+            padding: 48px 32px;
+            background: var(--white);
+            border-radius: 24px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border: 1px solid var(--gray-100);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--secondary);
+            color: var(--white);
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 20px 32px;
+            border-radius: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.3);
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            line-height: 1.4;
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+            font-size: 0.875rem;
+            border-top: 1px solid var(--gray-100);
+            margin-top: 20px;
+        }
+
+        .footer p {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+            .article-header h1 {
+                font-size: 2.75rem;
+            }
+            .content-section {
+                padding: 56px;
+            }
+            .trust-section {
+                font-size: 1.35rem;
+            }
+        }
+        
+        @media (max-width: 767px) {
+            .content-section {
+                padding: 24px;
+            }
+            .btn {
+                padding: 16px;
+                font-size: 1.125rem;
+            }
+            .cta-container {
+                padding: 32px 16px;
+                margin: 40px 0 0;
+            }
+            .article-header {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <a href="/" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-car"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+                Ubezpieczenia Aut w DE
+            </a>
+        </div>
+    </header>
+
+    <div class="article-header">
+        <div class="container">
+            <h1>Dlaczego zmiana ubezpieczenia auta w Niemczech co roku to czysty zysk? Dowiedz się, jak oszczędzić do 850€.</h1>
+        </div>
+    </div>
+
+    <main class="container">
+        <article class="content-section">
+            <h2>Dlaczego warto regularnie zmieniać ubezpieczenie?</h2>
+            <p>W Niemczech system ubezpieczeń komunikacyjnych (KFZ-Versicherung) opiera się na klasach bezszkodowej jazdy (<strong>SF-Klasse - Schadenfreiheitsklasse</strong>). Z każdym rokiem bezwypadkowej jazdy Twoja klasa rośnie, co w teorii powinno automatycznie obniżać Twoją składkę.</p>
+            <p>Niestety w praktyce lojalność wobec jednego ubezpieczyciela rzadko się opłaca. Firmy ubezpieczeniowe stosują znaną strategię – przyciągają <strong>nowych klientów</strong> bardzo atrakcyjnymi rabatami i tańszymi taryfami początkowymi. W rezultacie osoby, które decydują się na zmianę ubezpieczyciela co roku, często płacą znacznie mniej za ten sam (a nierzadko i lepszy) zakres ochrony niż lojalni klienci, którzy zostają w tej samej firmie przez lata.</p>
+
+            <h2>Kiedy jest najlepszy moment na zmianę?</h2>
+            <p>Większość standardowych umów ubezpieczeniowych w Niemczech trwa do końca roku kalendarzowego. Aby skutecznie zrezygnować z obecnej polisy bez ponoszenia konsekwencji, należy zachować jednomiesięczny okres wypowiedzenia. To sprawia, że <strong>magiczną datą jest 30 listopada (Stichtag)</strong>. Do tego dnia Twoje wypowiedzenie musi zostać dostarczone do obecnego ubezpieczyciela.</p>
+            <p>Od tej reguły istnieją jednak bardzo ważne wyjątki! Masz prawo do <strong>Sonderkündigungsrecht</strong> (specjalne prawo do wypowiedzenia umowy ze skutkiem natychmiastowym) w następujących sytuacjach:</p>
+            <ul class="simple-list">
+                <li>Gdy <strong>zmieniasz samochód</strong> (kupujesz inne auto i rejestrujesz je na siebie).</li>
+                <li>Gdy Twój obecny ubezpieczyciel <strong>podniesie składkę</strong> (przy zachowaniu tego samego zakresu ochrony, bez zmiany klasy SF z Twojej winy).</li>
+            </ul>
+
+            <h2>Na co zwrócić uwagę przy wyborze nowej polisy?</h2>
+            <ul class="feature-list">
+                <li>
+                    <span class="list-icon">🛡️</span>
+                    <strong>Zakres ochrony (Teilkasko vs Vollkasko)</strong>
+                    Teilkasko chroni przed zdarzeniami losowymi (np. kradzież, pożar, stłuczenie szyby, szkody po gradobiciu). Vollkasko (odpowiednik polskiego AC) pokrywa dodatkowo szkody wyrządzone z Twojej winy oraz akty wandalizmu. Wybierz wariant ochrony dopasowany do wieku i rynkowej wartości Twojego pojazdu.
+                </li>
+                <li>
+                    <span class="list-icon">💰</span>
+                    <strong>Opcja Werkstattbindung</strong>
+                    Oznacza to zgodę na naprawę samochodu w warsztatach partnerskich ubezpieczalni po wypadku. Wybranie tej opcji w polisie potrafi <strong>obniżyć składkę od 10% do nawet 20%</strong>. W zamian tracisz swobodę wyboru dowolnego mechanika w razie szkody (opcja ta nie jest polecana dla nowych aut na gwarancji producenta, ale dla starszych pojazdów to czysty zysk).
+                </li>
+                <li>
+                    <span class="list-icon">📅</span>
+                    <strong>Dodatki do ubezpieczenia</strong>
+                    Zawsze sprawdzaj szczegóły polisy! Warto upewnić się, że zawiera ona ochronę przed szkodami wyrządzonymi przez dzikie zwierzęta (<strong>Marderbissschäden</strong> – przegryzione kable przez kuny to częsta awaria w DE) oraz <strong>Mallorca-Police</strong>, czyli niezwykle przydatną ochronę wyrównującą sumę gwarancyjną podczas wypożyczania aut na wakacjach za granicą.
+                </li>
+            </ul>
+
+            <div class="trust-section">
+                "Jesteśmy częścią społeczności Polaków w Niemczech. Rozumiemy lokalny rynek i pomagamy Ci przejść przez formalności bez bariery językowej."
+            </div>
+
+            <div class="cta-container">
+                <a href="https://www.tarifcheck.com/41R4Spj" target="_blank" rel="noopener noreferrer" class="btn">
+                    Przejdź do porównywarki i sprawdź swoją oszczędność
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <p>Portal jest niezależnym operatorem porównawczym. Korzystanie z serwisu jest całkowicie bezpłatne. Po kliknięciu w przycisk zostaniesz przekierowany do oficjalnego formularza naszego partnera - Tarifcheck.de.</p>
+    </footer>
+
+</body>
+</html>
