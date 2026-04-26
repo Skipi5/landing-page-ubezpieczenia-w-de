@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poradnik: Jak obliczyć ubezpieczenie auta w Niemczech? - Krok po Kroku</title>
+    <meta name="description" content="Krok po kroku wyjaśniamy jak wypełnić kalkulator ubezpieczenia samochodu w Niemczech. Zobacz jakie dane przygotować, aby oszczędzić.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e40af;
+            --primary-hover: #1d4ed8;
+            --secondary: #f97316;
+            --secondary-hover: #ea580c;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header / Nav */
+        .header {
+            background-color: var(--white);
+            padding: 20px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 1.25rem;
+        }
+        
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 20px;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .content-card {
+            background-color: var(--white);
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .intro {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            margin-bottom: 40px;
+        }
+
+        .step {
+            margin-bottom: 40px;
+            padding-left: 50px;
+            position: relative;
+        }
+
+        .step::before {
+            content: counter(step-counter);
+            counter-increment: step-counter;
+            position: absolute;
+            left: 0;
+            top: 0;
+            background-color: var(--primary);
+            color: var(--white);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .steps-container {
+            counter-reset: step-counter;
+        }
+
+        .step h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+            line-height: 36px;
+            margin-top: 0;
+        }
+
+        .step p {
+            margin-bottom: 15px;
+            color: var(--text-light);
+        }
+
+        .tip-box {
+            background-color: #eff6ff;
+            border-left: 4px solid var(--primary);
+            padding: 15px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+        
+        .tip-box strong {
+            color: var(--primary);
+        }
+
+        .cta-bottom {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 40px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: var(--white);
+            font-size: 1.125rem;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.3);
+        }
+
+        .btn:hover {
+            background-color: var(--secondary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.4);
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            margin-bottom: 15px;
+            color: var(--text-light);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        @media (max-width: 768px) {
+            .content-card {
+                padding: 20px;
+            }
+            .step {
+                padding-left: 0;
+            }
+            .step::before {
+                position: static;
+                display: inline-flex;
+                margin-bottom: 15px;
+            }
+            .step h3 {
+                line-height: 1.3;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a href="/" class="nav-logo">UbezpieczeniaAut.de</a>
+            <div class="nav-links">
+                <a href="/">Strona główna</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="content-card">
+            <h1>Poradnik: Jak obliczyć ubezpieczenie auta krok po kroku</h1>
+            <p class="intro">Wypełnienie formularza kalkulacyjnego może wydawać się skomplikowane ze względu na niemieckie nazewnictwo. Poniżej wyjaśniamy krok po kroku, jakie dane będą Ci potrzebne i gdzie je wpisać, aby szybko otrzymać najlepsze oferty i nie przepłacać.</p>
+
+            <div class="steps-container">
+                <div class="step">
+                    <h3>Krok 1: Dane pojazdu (Fahrzeugdaten)</h3>
+                    <p>Na samym początku musisz zidentyfikować swój samochód. Najszybciej zrobisz to za pomocą numerów HSN i TSN (tzw. <em>Schlüsselnummern</em>), które znajdziesz w niemieckim dowodzie rejestracyjnym (<em>Zulassungsbescheinigung Teil I</em>).</p>
+                    <ul>
+                        <li><strong>HSN (Herstellerschlüsselnummer):</strong> 4-cyfrowy kod producenta (punkt 2.1 w nowym dowodzie).</li>
+                        <li><strong>TSN (Typschlüsselnummer):</strong> 3-literowy lub cyfrowo-literowy kod modelu (punkt 2.2 w nowym dowodzie).</li>
+                    </ul>
+                    <div class="tip-box">
+                        <strong>Wskazówka:</strong> Jeśli nie masz jeszcze niemieckiego dowodu rejestracyjnego (np. auto jest z Polski lub dopiero zamierzasz je kupić), możesz wybrać auto ręcznie z listy (Marka &rarr; Model &rarr; Typ silnika i moc).
+                    </div>
+                </div>
+
+                <div class="step">
+                    <h3>Krok 2: Użytkowanie pojazdu (Nutzung)</h3>
+                    <p>Ubezpieczyciel musi wiedzieć, w jaki sposób będziesz korzystać z auta. Ma to duży wpływ na kalkulację ryzyka i cenę składki.</p>
+                    <ul>
+                        <li><strong>Roczny przebieg (Fahrleistung):</strong> Oszacuj, ile kilometrów rocznie pokonujesz. Najczęściej wybierane przedziały to 10 000 - 15 000 km. Pamiętaj, by nie zawyżać tej wartości „na zapas”, ponieważ to podnosi koszty. W razie potrzeby zawsze możesz podwyższyć ten limit w trakcie roku.</li>
+                        <li><strong>Miejsce parkowania na noc (Stellplatz):</strong> Gdzie parkujesz auto? Wybór garażu (<em>Einzelgarage</em> / <em>Sammelgarage</em>) lub wiaty (<em>Carport</em>) z reguły obniża składkę w porównaniu do parkowania na ulicy (<em>Straße</em>).</li>
+                        <li><strong>Sposób użytkowania:</strong> Zaznacz prywatny (<em>privat</em>) czy również służbowy (<em>gewerblich</em>). Dojazdy do pracy wliczają się w użytek prywatny.</li>
+                    </ul>
+                </div>
+
+                <div class="step">
+                    <h3>Krok 3: Kierowcy (Fahrerkreis)</h3>
+                    <p>W tym kroku podajesz informacje, kto będzie prowadził samochód. Pamiętaj, że im szersze grono kierowców (a zwłaszcza młodych), tym wyższa składka.</p>
+                    <ul>
+                        <li><strong>Tylko Ty (Versicherungsnehmer):</strong> Najtańsza i najbezpieczniejsza z punktu widzenia ubezpieczyciela opcja.</li>
+                        <li><strong>Partner / Współmałżonek (Lebenspartner / Ehepartner):</strong> Dodanie partnera mieszkającego pod tym samym adresem zazwyczaj niewiele lub wcale nie podnosi ceny.</li>
+                        <li><strong>Inne osoby (Beliebige Fahrer / Kinder):</strong> W tym przypadku konieczne będzie podanie najniższego lub najwyższego wieku kierowcy. Młodzi kierowcy (poniżej 23-25 roku życia) drastycznie podnoszą koszt ubezpieczenia.</li>
+                    </ul>
+                </div>
+
+                <div class="step">
+                    <h3>Krok 4: Historia ubezpieczenia i zniżki (Vorversicherung &amp; SF-Klasse)</h3>
+                    <p>To kluczowy moment decydujący o cenie. SF-Klasse (<em>Schadenfreiheitsklasse</em>) to niemiecki odpowiednik zniżek za bezszkodową jazdę.</p>
+                    <ul>
+                        <li><strong>Przeniesienie zniżek z Polski:</strong> Wielu niemieckich ubezpieczycieli akceptuje polskie zniżki (warto wcześniej pobrać zaświadczenie z UFG przetłumaczone na język niemiecki). Jeśli zamierzasz to zrobić, wskaż odpowiednią klasę SF. Za każdy pełny rok bezszkodowej jazdy przysługuje w uproszczeniu jedna klasa (np. 5 lat = SF 5).</li>
+                        <li><strong>Data zakupu (Kaufdatum):</strong> Kiedy nabyłeś pojazd?</li>
+                        <li><strong>Data pierwszej rejestracji na Ciebie (Zulassung auf den Halter):</strong> Może być różna od daty zakupu.</li>
+                        <li><strong>Poprzedni ubezpieczyciel:</strong> Jeśli ubezpieczenie było w innej niemieckiej firmie, podaj jej nazwę. Pozwoli to nowemu ubezpieczycielowi automatycznie ściągnąć Twoje zniżki (SF-Klasse).</li>
+                    </ul>
+                </div>
+
+                <div class="step">
+                    <h3>Krok 5: Wybór zakresu ochrony (Versicherungsschutz)</h3>
+                    <p>Musisz zadecydować, jak kompleksowej ochrony potrzebujesz:</p>
+                    <ul>
+                        <li><strong>Haftpflicht (OC):</strong> Obowiązkowe. Pokrywa koszty szkód, które wyrządzisz innym uczestnikom ruchu.</li>
+                        <li><strong>Teilkasko (AC częściowe):</strong> Obejmuje kradzież auta, pożar, uderzenie pioruna, gradobicie, zderzenie ze zwierzyną leśną i stłuczenie szyb. Zazwyczaj wybiera się tę opcję z udziałem własnym (<em>Selbstbeteiligung</em>) w wysokości 150€.</li>
+                        <li><strong>Vollkasko (AC pełne):</strong> Obejmuje wszystkie punkty z Teilkasko oraz dodatkowo uszkodzenia Twojego auta z Twojej winy i akty wandalizmu. Polecane dla aut nowych oraz mających do około 5 lat. Standardowy udział własny to 300€ dla Vollkasko i 150€ dla Teilkasko (VK 300 / TK 150).</li>
+                    </ul>
+                </div>
+
+                <div class="step">
+                    <h3>Krok 6: Otrzymanie wyników i wybór oferty</h3>
+                    <p>Po uzupełnieniu formularza kliknij przycisk „berechnen” (oblicz), a system w zaledwie kilka sekund wygeneruje zestawienie ofert, począwszy od tych najtańszych.</p>
+                    <div class="tip-box">
+                        <strong>Na co zwrócić uwagę:</strong> Sprawdź, czy wybrana taryfa ma sumę gwarancyjną (<em>Deckungssumme</em>) na minimum 100 milionów euro. Upewnij się także, że opcja <strong>„grobe Fahrlässigkeit”</strong> jest uwzględniona – chroni Cię to przed odmową wypłaty odszkodowania w razie rażącego niedbalstwa z Twojej strony (np. przejazd na późnym żółtym świetle).
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-bottom">
+                <a href="https://www.tarifcheck.com/41R4Spj" target="_blank" rel="noopener noreferrer" class="btn">
+                    Przejdź do kalkulatora i sprawdź ceny &rarr;
+                </a>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Portal jest niezależnym operatorem porównawczym. Przedstawione informacje mają charakter poradnikowy i nie stanowią wiążącej oferty handlowej.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
